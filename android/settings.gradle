@@ -1,0 +1,2 @@
+rootProject.name = 'DroidVoice'
+include ':app'
