@@ -1,0 +1,7 @@
+{
+  "name": "DroidVoice",
+  "description": "A comprehensive roadmap and development dashboard for building a voice-automated Android application, featuring AI-powered command mapping and Kotlin code generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
