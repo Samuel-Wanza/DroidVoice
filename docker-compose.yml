@@ -2,9 +2,14 @@
 version: '3.8'
 services:
   droidvoice:
-    build: .
+    build:
+      context: .
+      args:
+        GEMINI_API_KEY: ${GEMINI_API_KEY}
     ports:
       - "8080:80"
     environment:
-      - NODE_ENV=production
+      - NODE_ENV=${NODE_ENV:-production}
+    env_file:
+      - .env
     restart: always
